@@ -8,7 +8,7 @@ Hi, I'm **Alcar**. I play a lot of **Mind Over Magic**, and I make quality-of-li
 
 <!-- shared:mod-list -->
 - **[Schedule Fix](https://github.com/Alcar-s-Mods/mom-schedule-fix)**: mages stay close to home during their Sleep, Eating and Recreation blocks instead of running off to do chores.
-- **Mod Menu**: change any mod's settings from inside the game's options menu. *(Coming soon.)*
+- **[Mod Menu](https://github.com/Alcar-s-Mods/mom-mod-menu)**: change any mod's settings in game, from a new Mods tab in the game's Settings window.
 <!-- /shared:mod-list -->
 
 Each mod's page explains what it does, how to use it and every setting it has.
