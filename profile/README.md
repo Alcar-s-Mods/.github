@@ -37,7 +37,7 @@ Open an issue on the mod's repository (the **Issues** tab), or post on its Nexus
 <!-- shared:ai-disclosure -->
 ## AI disclosure
 
-I use AI (Anthropic's Claude) extensively when creating my mods. All of the code is ultimately reviewed by me and tested extensively in game before I release it to the public.
+I have coding experience, and I use AI (Anthropic's Claude) extensively when creating my mods. All of the code is ultimately reviewed by me and tested extensively in game before I release it to the public.
 
 — Alcar
 <!-- /shared:ai-disclosure -->
