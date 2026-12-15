@@ -1,8 +1,8 @@
 # Alcar's Mods
 
-Hi, I'm Alcar. I make mods for **Mind Over Magic** that fix small annoyances and make running your school smoother, while keeping the game's feel intact. Every mod is free, open source and tested in game before release.
+Hi, I'm **Alcar**. I play a lot of **Mind Over Magic**, and I make quality-of-life and game-logic mods for it: small fixes that make running your school smoother without changing the game's feel. All of my mods are free, open source, single-player, and tested in game before release.
 
-> **Works with Mod Menu:** all of my mods can be set up in game under Options > Mods once Mod Menu is installed.
+> **Works with Mod Menu:** every mod here can be set up in game under **Options > Mods** once Mod Menu is installed. No config files needed.
 
 ## Mind Over Magic mods
 
@@ -11,11 +11,28 @@ Hi, I'm Alcar. I make mods for **Mind Over Magic** that fix small annoyances and
 - **Mod Menu**: change any mod's settings from inside the game's options menu. *(Coming soon.)*
 <!-- /shared:mod-list -->
 
-Each mod's page explains what it does, how to install it (with BepInEx 5) and how to change its settings. Downloads are on each mod's Releases page.
+Each mod's page explains what it does, how to use it and every setting it has.
+
+## How to install
+
+My mods use **BepInEx 5**, the free mod loader most Unity game mods use. You only need to set it up once:
+
+<!-- shared:install-bepinex -->
+1. **Find your game folder.** In Steam, right-click Mind Over Magic → *Manage* → *Browse local files*. The folder that opens is your game folder.
+2. **Install BepInEx 5** (skip this if you already have it). Go to the [BepInEx releases page](https://github.com/BepInEx/BepInEx/releases), find the latest **5.4.x** release (not 6), and download the file ending in **win_x64.zip**. Unzip everything into your game folder, so that `winhttp.dll` and a `BepInEx` folder sit next to `mindovermagic.exe`.
+3. **Start the game once**, wait for the main menu, then quit. This lets BepInEx set itself up.
+<!-- /shared:install-bepinex -->
+
+4. **Add a mod.** Download its zip from the **Releases** page of the mod's repository and unzip it into your game folder.
+5. **Play!** Mods are on as soon as you start the game.
 
 ## Found a bug or have an idea?
 
-Open an issue on the mod's GitHub page (the Issues tab), or post on its Nexus Mods page. For bugs, please include your game version, the mod's version and the file `BepInEx\LogOutput.log` from the game folder.
+Open an issue on the mod's repository (the **Issues** tab), or post on its Nexus Mods page. For bugs, please include:
+
+- your game version and the mod's version,
+- what happened, and what you expected to happen,
+- the file `<game folder>\BepInEx\LogOutput.log` from the session where it happened.
 
 <!-- shared:ai-disclosure -->
 ## AI disclosure
@@ -27,4 +44,4 @@ I use AI (Anthropic's Claude) extensively when creating my mods. All of the code
 
 ---
 
-These are unofficial fan mods, not made, endorsed or supported by Sparkypants or Klei. Mind Over Magic belongs to its owners.
+These are unofficial fan mods. They are not made, endorsed or supported by Sparkypants or Klei, and are not affiliated with them. Mind Over Magic belongs to its owners.
