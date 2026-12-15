@@ -2,7 +2,7 @@
 
 Hi, I'm **Alcar**. I play a lot of **Mind Over Magic**, and I make quality-of-life and game-logic mods for it: small fixes that make running your school smoother without changing the game's feel. All of my mods are free, open source, single-player, and tested in game before release.
 
-> **Works with Mod Menu:** every mod here can be set up in game under **Options > Mods** once Mod Menu is installed. No config files needed.
+> **Works with Mod Menu:** every mod here can be set up in game, in the **Mods tab of the Settings window**, once [Mod Menu](https://github.com/Alcar-s-Mods/mom-mod-menu) is installed. No config files needed.
 
 ## Mind Over Magic mods
 
