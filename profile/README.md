@@ -7,6 +7,7 @@ Hi, I'm **Alcar**. I play a lot of **Mind Over Magic**, and I make quality-of-li
 ## Mind Over Magic mods
 
 <!-- shared:mod-list -->
+- **[Emergency Task Priority](https://github.com/Alcar-s-Mods/mom-emergency-task-priority)**: adds Emergency (!!) to Task Priority, so any task can be rushed without waking sleeping mages.
 - **[Storage Manager](https://github.com/Alcar-s-Mods/mom-storage-manager)** ([Nexus Mods](https://www.nexusmods.com/mindovermagic/mods/10)): name your chests, see which are full or overallocated, and manage every chest and item from one Storage window.
 - **[Schedule Fix](https://github.com/Alcar-s-Mods/mom-schedule-fix)** ([Nexus Mods](https://www.nexusmods.com/mindovermagic/mods/9)): mages stay close to home during their Sleep, Eating and Recreation blocks instead of running off to do chores.
 - **[Mod Menu](https://github.com/Alcar-s-Mods/mom-mod-menu)** ([Nexus Mods](https://www.nexusmods.com/mindovermagic/mods/8)): change any mod's settings in game, from a new Mods tab in the game's Settings window.
