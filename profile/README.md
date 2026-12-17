@@ -28,7 +28,11 @@ My mods use **BepInEx 5**, the free mod loader most Unity game mods use. You onl
 4. **Add a mod.** Download its zip from the **Releases** page of the mod's repository and unzip it into your game folder.
 5. **Play!** Mods are on as soon as you start the game.
 
-## Found a bug or have an idea?
+## Request a mod
+
+Have an idea for a new Mind Over Magic mod? Post it in [**Mod requests**](https://github.com/orgs/Alcar-s-Mods/discussions/categories/mod-requests). You can also upvote and comment on other people's requests, which helps me see what players want most.
+
+## Found a bug or have an idea for one of my mods?
 
 Open an issue on the mod's repository (the **Issues** tab), or post on its Nexus Mods page. For bugs, please include:
 
