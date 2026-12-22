@@ -30,7 +30,7 @@ My mods use **BepInEx 5**, the free mod loader most Unity game mods use. You onl
 
 ## Request a mod
 
-Have an idea for a new Mind Over Magic mod? Post it in [**Mod requests**](https://github.com/orgs/Alcar-s-Mods/discussions/categories/mod-requests). You can also upvote and comment on other people's requests, which helps me see what players want most.
+Have an idea for a new Mind Over Magic mod? Post it in [**Mod Requests**](https://github.com/orgs/Alcar-s-Mods/discussions/categories/mod-requests). You can also upvote and comment on other people's requests, which helps me see what players want most.
 
 ## Found a bug or have an idea for one of my mods?
 
